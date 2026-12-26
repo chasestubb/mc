@@ -1,0 +1,23 @@
+{
+  "minecraft_version": "26.3",
+  "loader": "fabric",
+  "mods": [
+    "fabric-api",
+    "sodium",
+    "entityculling",
+    "ferrite-core",
+    "lithium",
+    "xaeros-minimap",
+    "xaeros-world-map",
+    "shulkerboxtooltip",
+    "inventory-profiles-next",
+    "better-mount-hud"
+  ],
+  "resourcepacks": [
+    "faithful-32x"
+  ],
+  "optional_mods": {
+    "simple-voice-chat": "Needed on the client to use the server's voice chat plugin",
+    "enchantment-descriptions": "Tooltip explainers for enchantments (left out by default; Chase disliked them)"
+  }
+}
